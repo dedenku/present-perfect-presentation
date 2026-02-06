@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presentasi Interaktif: Present Perfect Tenses</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="assets/css/custom.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'perfect-simple': '#4CAF50',
+                        'perfect-continuous': '#2E7D32',
+                        'positive-border': '#4CAF50',
+                        'negative-border': '#EF5350',
+                        'question-border': '#42A5F5',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 text-gray-800 dark:text-gray-200 font-sans antialiased">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 bg-white dark:bg-gray-800 shadow-md z-50">
+        <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-perfect-continuous">Present Perfect Tenses</h1>
+            <div class="flex items-center space-x-4">
+                <button id="theme-toggle" class="p-2 rounded-full text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700">
+                    <svg id="theme-toggle-dark-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
+                    <svg id="theme-toggle-light-icon" class="w-5 h-5 hidden" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 5.05A1 1 0 003.636 6.464l.707.707a1 1 0 001.414-1.414l-.707-.707zM3 11a1 1 0 100-2H2a1 1 0 100 2h1zm7.536 2.464l-.707.707a1 1 0 001.414 1.414l.707-.707a1 1 0 00-1.414-1.414zM13.536 6.464a1 1 0 00-1.414-1.414l-.707.707a1 1 0 001.414 1.414l.707-.707z"></path></svg>
+                </button>
+                <button id="sidebar-toggle" class="p-2 rounded-full text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Sidebar -->
+    <aside id="sidebar" class="fixed top-0 right-0 h-full w-80 bg-white dark:bg-gray-800 shadow-lg z-60 transform translate-x-full transition-transform duration-300 ease-in-out">
+        <div class="p-4">
+            <h2 class="text-xl font-bold mb-4">Quick Reference</h2>
+            <!-- Content will be added here via JS -->
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="pt-20">
+        <div class="swiper-container h-[calc(100vh-5rem)]">
+            <div class="swiper-wrapper">
+                <!-- Slide 1: Pengantar -->
+                <div class="swiper-slide">
+                    <div class="container mx-auto px-6 py-12 flex flex-col items-center justify-center h-full text-center">
+                        <h2 class="text-4xl font-bold mb-4" data-aos="fade-down">Selamat Datang di Presentasi Present Perfect</h2>
+                        <p class="text-xl text-gray-600 dark:text-gray-400" data-aos="fade-up" data-aos-delay="200">Mari kita selami perbedaan antara Present Perfect Simple dan Continuous.</p>
+                        <div class="mt-8 p-6 bg-white dark:bg-gray-800 rounded-lg shadow-lg max-w-2xl" data-aos="fade-up" data-aos-delay="400">
+                            <h3 class="font-bold text-2xl mb-3 text-perfect-continuous">Apa itu Present Perfect?</h3>
+                            <p class="text-left">Present Perfect Tense adalah cara kita menghubungkan masa lalu dengan masa sekarang. Tense ini membicarakan tentang:</p>
+                            <ul class="text-left mt-4 space-y-2 list-disc list-inside">
+                                <li>Aksi yang dimulai di masa lalu dan masih berlanjut atau masih relevan sampai sekarang.</li>
+                                <li>Pengalaman hidup yang terjadi di waktu yang tidak spesifik di masa lalu.</li>
+                                <li>Aksi yang baru saja selesai dan dampaknya masih terasa.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2: Present Perfect Simple -->
+                <div class="swiper-slide" style="background-color: #f0fff4;" data-title="Simple: Rumus">
+                    <div class="container mx-auto px-6 py-8 h-full flex flex-col justify-center">
+                        <h2 class="text-3xl font-bold text-center mb-6 text-perfect-simple" data-aos="fade-down">Present Perfect Simple</h2>
+                        <div class="grid md:grid-cols-3 gap-6">
+                            <!-- Positive -->
+                            <div class="bg-white dark:bg-gray-800 p-4 rounded-lg shadow-md border-l-4 border-positive-border" data-aos="fade-up">
+                                <h3 class="font-bold text-xl mb-2 flex items-center"><span class="text-2xl mr-2 text-positive-border">+</span> Kalimat Positif</h3>
+                                <div class="formula-box bg-green-50 dark:bg-gray-700 p-3 rounded-md text-sm mb-3">
+                                    <span class="font-bold text-blue-600">Subject</span> + <span class="font-bold text-red-600">have/has</span> + <span class="font-bold text-purple-600">Past Participle (V3)</span>
+                                </div>
+                                <ul class="list-disc list-inside space-y-1 text-sm">
+                                    <li>I <span class="font-semibold">have finished</span> my homework.</li>
+                                    <li>She <span class="font-semibold">has visited</span> Bali twice.</li>
+                                    <li>They <span class="font-semibold">have learned</span> English.</li>
+                                </ul>
+                            </div>
+                            <!-- Negative -->
+                            <div class="bg-white dark:bg-gray-800 p-4 rounded-lg shadow-md border-l-4 border-negative-border" data-aos="fade-up" data-aos-delay="200">
+                                <h3 class="font-bold text-xl mb-2 flex items-center"><span class="text-2xl mr-2 text-negative-border">-</span> Kalimat Negatif</h3>
+                                <div class="formula-box bg-red-50 dark:bg-gray-700 p-3 rounded-md text-sm mb-3">
+                                    <span class="font-bold text-blue-600">Subject</span> + <span class="font-bold text-red-600">haven't/hasn't</span> + <span class="font-bold text-purple-600">V3</span>
+                                </div>
+                                <ul class="list-disc list-inside space-y-1 text-sm">
+                                    <li>I <span class="font-semibold">haven't done</span> my project yet.</li>
+                                    <li>He <span class="font-semibold">hasn't replied</span> to my message.</li>
+                                    <li>We <span class="font-semibold">haven't seen</span> that movie.</li>
+                                </ul>
+                            </div>
+                            <!-- Question -->
+                            <div class="bg-white dark:bg-gray-800 p-4 rounded-lg shadow-md border-l-4 border-question-border" data-aos="fade-up" data-aos-delay="400">
+                                <h3 class="font-bold text-xl mb-2 flex items-center"><span class="text-2xl mr-2 text-question-border">?</span> Kalimat Tanya</h3>
+                                <div class="formula-box bg-blue-50 dark:bg-gray-700 p-3 rounded-md text-sm mb-3">
+                                    <span class="font-bold text-red-600">Have/Has</span> + <span class="font-bold text-blue-600">Subject</span> + <span class="font-bold text-purple-600">V3</span>?
+                                </div>
+                                <ul class="list-disc list-inside space-y-1 text-sm">
+                                    <li><span class="font-semibold">Have you ever been</span> to Jakarta?</li>
+                                    <li><span class="font-semibold">Has she finished</span> her exam?</li>
+                                    <li><span class="font-semibold">Have they arrived</span> yet?</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 3: Present Perfect Continuous -->
+                <div class="swiper-slide" style="background-color: #e8f5e9;" data-title="Continuous: Rumus">
+                    <div class="container mx-auto px-6 py-8 h-full flex flex-col justify-center">
+                        <h2 class="text-3xl font-bold text-center mb-6 text-perfect-continuous" data-aos="fade-down">Present Perfect Continuous</h2>
+                        <div class="grid md:grid-cols-3 gap-6">
+                            <!-- Positive -->
+                            <div class="bg-white dark:bg-gray-800 p-4 rounded-lg shadow-md border-l-4 border-positive-border" data-aos="fade-up">
+                                <h3 class="font-bold text-xl mb-2 flex items-center"><span class="text-2xl mr-2 text-positive-border">+</span> Kalimat Positif</h3>
+                                <div class="formula-box bg-green-50 dark:bg-gray-700 p-3 rounded-md text-sm mb-3">
+                                    <span class="font-bold text-blue-600">S</span> + <span class="font-bold text-red-600">have/has</span> + <span class="font-bold text-green-600">been</span> + <span class="font-bold text-orange-500">verb-ing</span>
+                                </div>
+                                <ul class="list-disc list-inside space-y-1 text-sm">
+                                    <li>I <span class="font-semibold">have been studying</span> for 2 hours.</li>
+                                    <li>She <span class="font-semibold">has been waiting</span> since morning.</li>
+                                    <li>They <span class="font-semibold">have been playing</span> games all day.</li>
+                                </ul>
+                            </div>
+                            <!-- Negative -->
+                            <div class="bg-white dark:bg-gray-800 p-4 rounded-lg shadow-md border-l-4 border-negative-border" data-aos="fade-up" data-aos-delay="200">
+                                <h3 class="font-bold text-xl mb-2 flex items-center"><span class="text-2xl mr-2 text-negative-border">-</span> Kalimat Negatif</h3>
+                                <div class="formula-box bg-red-50 dark:bg-gray-700 p-3 rounded-md text-sm mb-3">
+                                    <span class="font-bold text-blue-600">S</span> + <span class="font-bold text-red-600">haven't/hasn't</span> + <span class="font-bold text-green-600">been</span> + <span class="font-bold text-orange-500">verb-ing</span>
+                                </div>
+                                <ul class="list-disc list-inside space-y-1 text-sm">
+                                    <li>I <span class="font-semibold">haven't been sleeping</span> well.</li>
+                                    <li>He <span class="font-semibold">hasn't been practicing</span> enough.</li>
+                                    <li>We <span class="font-semibold">haven't been watching</span> the series.</li>
+                                </ul>
+                            </div>
+                            <!-- Question -->
+                            <div class="bg-white dark:bg-gray-800 p-4 rounded-lg shadow-md border-l-4 border-question-border" data-aos="fade-up" data-aos-delay="400">
+                                <h3 class="font-bold text-xl mb-2 flex items-center"><span class="text-2xl mr-2 text-question-border">?</span> Kalimat Tanya</h3>
+                                <div class="formula-box bg-blue-50 dark:bg-gray-700 p-3 rounded-md text-sm mb-3">
+                                    <span class="font-bold text-red-600">Have/Has</span> + <span class="font-bold text-blue-600">S</span> + <span class="font-bold text-green-600">been</span> + <span class="font-bold text-orange-500">verb-ing</span>?
+                                </div>
+                                <ul class="list-disc list-inside space-y-1 text-sm">
+                                    <li><span class="font-semibold">Have you been waiting</span> long?</li>
+                                    <li><span class="font-semibold">Has she been studying</span> hard?</li>
+                                    <li>How long <span class="font-semibold">have they been dating</span>?</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4: Perbandingan -->
+                <div class="swiper-slide" data-title="Perbandingan">
+                    <div class="container mx-auto px-6 py-8 h-full flex flex-col justify-center">
+                        <h2 class="text-3xl font-bold text-center mb-6" data-aos="fade-down">Simple vs. Continuous</h2>
+                        <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg" data-aos="fade-up">
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <h3 class="font-bold text-xl mb-2 text-perfect-simple">Present Perfect Simple</h3>
+                                    <p class="mb-3">Fokus pada <span class="font-semibold">hasil</span> atau <span class="font-semibold">selesainya</span> sebuah aksi.</p>
+                                    <ul class="list-disc list-inside space-y-2 text-sm">
+                                        <li>Menekankan jumlah atau berapa kali sesuatu terjadi.</li>
+                                        <li>Aksi yang sudah selesai (seringkali baru saja).</li>
+                                        <li>Pengalaman hidup.</li>
+                                        <li>Contoh: <span class="italic">I <span class="font-semibold">have read</span> three books this week.</span> (Hasil: 3 buku selesai dibaca)</li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-xl mb-2 text-perfect-continuous">Present Perfect Continuous</h3>
+                                    <p class="mb-3">Fokus pada <span class="font-semibold">durasi</span> atau <span class="font-semibold">proses</span> sebuah aksi (mungkin masih berlangsung).</p>
+                                     <ul class="list-disc list-inside space-y-2 text-sm">
+                                        <li>Menekankan berapa lama sesuatu telah terjadi.</li>
+                                        <li>Aksi yang dimulai di masa lalu dan masih berlanjut.</li>
+                                        <li>Aksi yang baru saja berhenti dan ada akibatnya sekarang.</li>
+                                        <li>Contoh: <span class="italic">I <span class="font-semibold">have been reading</span> for two hours.</span> (Durasi: selama 2 jam)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 5: Rangkuman -->
+                <div class="swiper-slide" data-title="Rangkuman">
+                    <div class="container mx-auto px-6 py-8 h-full flex flex-col justify-center items-center">
+                        <h2 class="text-3xl font-bold text-center mb-6" data-aos="fade-down">Rangkuman & Cheat Sheet</h2>
+                        <p class="text-center mb-8 max-w-2xl">Gunakan ini sebagai panduan cepat untuk memilih tense yang tepat. Jangan lupa untuk download PDF-nya!</p>
+                        <div class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg w-full max-w-4xl" data-aos="fade-up">
+                            <h3 class="font-bold text-xl mb-4 text-center">Decision Flowchart</h3>
+                            <div class="text-center">
+                                <p class="font-semibold">Apakah aksi masih berlangsung atau fokus pada durasi?</p>
+                                <p class="text-2xl my-2">👇</p>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div>
+                                        <p class="font-bold text-perfect-continuous">YA</p>
+                                        <p class="mt-1 p-2 bg-green-100 dark:bg-green-900 rounded">Gunakan Present Perfect Continuous</p>
+                                    </div>
+                                    <div>
+                                        <p class="font-bold text-perfect-simple">TIDAK</p>
+                                        <p class="mt-1 p-2 bg-blue-100 dark:bg-blue-900 rounded">Gunakan Present Perfect Simple</p>
+                                    </div>
+                                </div>
+                                <p class="mt-4 font-semibold">Apakah aksi sudah selesai dan fokus pada hasil?</p>
+                            </div>
+                            <div class="text-center mt-4">
+                                <button id="download-pdf" class="bg-perfect-continuous hover:bg-green-800 text-white font-bold py-2 px-4 rounded-lg transition duration-300">
+                                    Download Rangkuman PDF
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 6: Mini Exercise - Present Perfect Simple -->
+                <div class="swiper-slide" data-title="Latihan: Simple">
+                    <div class="container mx-auto px-6 py-8 h-full flex flex-col justify-center">
+                        <h2 class="text-3xl font-bold text-center mb-4 text-perfect-simple">Latihan: Present Perfect Simple</h2>
+                        <div id="exercise-simple" class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg w-full max-w-3xl mx-auto">
+                            <div id="quiz-container-simple">
+                                <div class="mb-4">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-sm font-semibold">Pertanyaan <span id="question-counter-simple">1</span> dari <span id="total-questions-simple">12</span></span>
+                                        <span id="score-simple" class="text-sm font-semibold">Skor: 0</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2.5 dark:bg-gray-700">
+                                        <div id="progress-bar-simple" class="bg-perfect-simple h-2.5 rounded-full" style="width: 8%"></div>
+                                    </div>
+                                </div>
+                                <div id="question-simple" class="text-lg font-semibold mb-4"></div>
+                                <div id="answers-simple" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+                                <div id="feedback-simple" class="mt-4 text-sm"></div>
+                                <button id="next-btn-simple" class="mt-4 bg-perfect-simple text-white font-bold py-2 px-4 rounded-lg float-right hidden">Selanjutnya</button>
+                            </div>
+                            <div id="results-container-simple" class="text-center hidden">
+                                <h3 class="text-2xl font-bold mb-4">Hasil Latihan</h3>
+                                <p class="mb-2">Skor Akhir Anda:</p>
+                                <p id="final-score-simple" class="text-4xl font-bold mb-4 text-perfect-simple"></p>
+                                <div id="score-breakdown-simple" class="mb-4"></div>
+                                <p id="result-message-simple" class="font-semibold mb-4"></p>
+                                <button id="restart-btn-simple" class="bg-perfect-simple hover:bg-green-600 text-white font-bold py-2 px-4 rounded-lg">Ulangi Latihan</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 7: Mini Exercise - Present Perfect Continuous -->
+                <div class="swiper-slide" data-title="Latihan: Continuous">
+                    <div class="container mx-auto px-6 py-8 h-full flex flex-col justify-center">
+                        <h2 class="text-3xl font-bold text-center mb-4 text-perfect-continuous">Latihan: Present Perfect Continuous</h2>
+                        <div id="exercise-continuous" class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg w-full max-w-3xl mx-auto">
+                            <div id="quiz-container-continuous">
+                                <div class="mb-4">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-sm font-semibold">Pertanyaan <span id="question-counter-continuous">1</span> dari <span id="total-questions-continuous">12</span></span>
+                                        <span id="score-continuous" class="text-sm font-semibold">Skor: 0</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2.5 dark:bg-gray-700">
+                                        <div id="progress-bar-continuous" class="bg-perfect-continuous h-2.5 rounded-full" style="width: 8%"></div>
+                                    </div>
+                                </div>
+                                <div id="question-continuous" class="text-lg font-semibold mb-4"></div>
+                                <div id="answers-continuous" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+                                <div id="feedback-continuous" class="mt-4 text-sm"></div>
+                                <button id="next-btn-continuous" class="mt-4 bg-perfect-continuous text-white font-bold py-2 px-4 rounded-lg float-right hidden">Selanjutnya</button>
+                            </div>
+                            <div id="results-container-continuous" class="text-center hidden">
+                                <h3 class="text-2xl font-bold mb-4">Hasil Latihan</h3>
+                                <p class="mb-2">Skor Akhir Anda:</p>
+                                <p id="final-score-continuous" class="text-4xl font-bold mb-4 text-perfect-continuous"></p>
+                                <p id="result-message-continuous" class="font-semibold mb-4"></p>
+                                <button id="restart-btn-continuous" class="bg-perfect-continuous hover:bg-green-800 text-white font-bold py-2 px-4 rounded-lg">Ulangi Latihan</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 8: Comprehensive Exercise - Simple vs Continuous -->
+                <div class="swiper-slide" data-title="Latihan: Komprehensif">
+                     <div class="container mx-auto px-6 py-8 h-full flex flex-col justify-center">
+                        <h2 class="text-3xl font-bold text-center mb-4">Latihan: Simple vs Continuous</h2>
+                        <div id="exercise-comprehensive" class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg w-full max-w-3xl mx-auto">
+                            <div id="quiz-container-comprehensive">
+                                <div class="mb-4">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-sm font-semibold">Pertanyaan <span id="question-counter-comprehensive">1</span> dari <span id="total-questions-comprehensive">18</span></span>
+                                        <span id="score-comprehensive" class="text-sm font-semibold">Skor: 0</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2.5 dark:bg-gray-700">
+                                        <div id="progress-bar-comprehensive" class="bg-blue-500 h-2.5 rounded-full" style="width: 5%"></div>
+                                    </div>
+                                </div>
+                                <div id="question-comprehensive" class="text-lg font-semibold mb-4"></div>
+                                <div id="answers-comprehensive" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+                                <div id="feedback-comprehensive" class="mt-4 text-sm"></div>
+                                <button id="next-btn-comprehensive" class="mt-4 bg-blue-500 text-white font-bold py-2 px-4 rounded-lg float-right hidden">Selanjutnya</button>
+                            </div>
+                            <div id="results-container-comprehensive" class="text-center hidden">
+                                <h3 class="text-2xl font-bold mb-4">Hasil Latihan Komprehensif</h3>
+                                <p id="final-score-comprehensive" class="text-4xl font-bold mb-4 text-blue-500"></p>
+                                <p id="result-message-comprehensive" class="font-semibold mb-4"></p>
+                                <button id="restart-btn-comprehensive" class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-lg">Ulangi Latihan</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 9: Mega Exercise - Mix Challenge -->
+                <div class="swiper-slide" data-title="Latihan: Mega">
+                     <div class="container mx-auto px-6 py-8 h-full flex flex-col justify-center">
+                        <h2 class="text-3xl font-bold text-center mb-4 text-red-500">Mega Challenge</h2>
+                        <div id="exercise-mega" class="bg-white dark:bg-gray-800 p-6 rounded-lg shadow-lg w-full max-w-4xl mx-auto">
+                             <div id="quiz-container-mega">
+                                <div class="mb-4">
+                                    <div class="flex justify-between items-center mb-2">
+                                        <span class="text-sm font-semibold">Pertanyaan <span id="question-counter-mega">1</span> dari <span id="total-questions-mega">25</span></span>
+                                        <span id="score-mega" class="text-sm font-semibold">Skor: 0</span>
+                                    </div>
+                                    <div class="w-full bg-gray-200 rounded-full h-2.5 dark:bg-gray-700">
+                                        <div id="progress-bar-mega" class="bg-red-500 h-2.5 rounded-full" style="width: 4%"></div>
+                                    </div>
+                                </div>
+                                <div id="question-mega" class="text-lg font-semibold mb-4"></div>
+                                <div id="answers-mega" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+                                <div id="feedback-mega" class="mt-4 text-sm"></div>
+                                <button id="next-btn-mega" class="mt-4 bg-red-500 text-white font-bold py-2 px-4 rounded-lg float-right hidden">Selanjutnya</button>
+                            </div>
+                            <div id="results-container-mega" class="text-center hidden">
+                                <h3 class="text-2xl font-bold mb-4">Hasil Mega Challenge</h3>
+                                <p id="final-score-mega" class="text-4xl font-bold mb-4 text-red-500"></p>
+                                <p id="result-message-mega" class="font-semibold mb-4"></p>
+                                <button id="restart-btn-mega" class="bg-red-500 hover:bg-red-600 text-white font-bold py-2 px-4 rounded-lg">Ulangi Latihan</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            <!-- Add Pagination -->
+            <div class="swiper-pagination"></div>
+
+            <!-- Add Navigation -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+    </main>
+    
+    <!-- Floating Action Button for Quick Reference -->
+    <button id="quick-ref-btn" class="fixed bottom-6 right-6 bg-perfect-continuous text-white w-14 h-14 rounded-full shadow-lg flex items-center justify-center">
+        <svg class="w-6 h-6" data-lucide="book-marked"></svg>
+    </button>
+
+
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
